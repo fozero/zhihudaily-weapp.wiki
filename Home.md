@@ -6,9 +6,6 @@ Welcome to the zhihudaily-weapp wiki!
 微信小程序开发文档  
 https://mp.weixin.qq.com/debug/wxadoc/dev/?t=20161107
 
-## 效果图
-![](https://raw.githubusercontent.com/fozero/zhihudaily-weapp/master/images/效果图1.jpg)
-![](https://raw.githubusercontent.com/fozero/zhihudaily-weapp/master/images/效果图2.jpg)
 
 1、下载微信小程序开发工具
 2、微信小程序注册申请 ，获取AppID(手机预览需用到)
