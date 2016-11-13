@@ -6,7 +6,7 @@ Welcome to the zhihudaily-weapp wiki!
 微信小程序开发文档  
 https://mp.weixin.qq.com/debug/wxadoc/dev/?t=20161107
 
-效果图
+## 效果图
 ![](https://raw.githubusercontent.com/fozero/zhihudaily-weapp/master/images/效果图1.jpg)
 ![](https://raw.githubusercontent.com/fozero/zhihudaily-weapp/master/images/效果图2.jpg)
 
